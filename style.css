@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    color: white;
+    padding: 0 80px;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    position: sticky;
+    font-weight: 900;
+}
+
+.naf:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.navlinks {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    opacity: 0.8;
+}
+
+.blacs:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.blach:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.black:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.blackh:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.cos h1 {
+    font-size: 60px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.cos p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+    opacity: 0.8;
+}
+
+.cos {
+    text-align: center;
+    margin-bottom: 100px;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    justify-content: center;
+    margin-top: 40px;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cta {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    margin-right: 20px;
+    border: 2px solid black;
+    font-weight: 700;
+}
+
+.cta:hover {
+    background-color: #e0e0e0;
+}
+
+.ct {
+    color: #ffffff;
+    background-color: black;
+    border: 1px solid #ffffff;
+    font-weight: 700;
+}
+
+.ct:hover {
+    background-color: #333333;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.box {
+    padding: 30px;
+    width: 500px;
+    height: 100px;
+    border-radius: 20px;
+    background-color: #1a1a1a;
+    transition: 0.3s;
+    border: 2px solid #1a1a1a;
+}
+
+.cosec img {
+    display: block;
+    margin: auto;
+}
+
+.cot {
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.Review1 {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    margin-right: 20px;
+}
+
+.Review2 {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    margin-right: 20px;
+}
+.sin{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 900;
+}
+footer{
+    text-align: center;
+    margin: 50px 0;
+    opacity: 0.6;
+}
